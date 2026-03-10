@@ -1,82 +1,156 @@
 * {
-    /* Свойства для сброса начальных стилей элементов */
+  /* Свойства для сброса начальных стилей элементов */
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-body {}
+body {
+  font-family: "Inter", sans-serif;
+  color: #303030;
+}
 
 header {
-    /* Стили для хедера */
+  /* Стили для хедера */
+  background-color: #2965f1;
+  height: 70px;
+  padding: 23px 0;
 }
 
 header span {
-    /* Стили для текста в хедере IT-INCUBATOR */
+  /* Стили для текста в хедере IT-INCUBATOR */
+  font-weight: 700;
+  font-size: 20px;
+  color: #fff;
 }
 
 .main-section {
-    /* Стили для первой секции */
+  /* Стили для первой секции */
+  background-color: #fafaff;
+  height: 1024px;
+  padding: 60px 0;
+  min-height: 100vh;
 }
 
 .main-title {
-    /* Стили для заголовка в первой секции */
+  /* Стили для заголовка в первой секции */
+  font-weight: 700;
+  font-size: 48px;
+  margin-bottom: 20px;
 }
 
 .main-text {
-    /* Стили для текста в первой секции */
+  /* Стили для текста в первой секции */
+  font-weight: 400;
+  font-size: 18px;
 }
 
 .main-image {
-    /* Стили для изображения в первой секции */
+  /* Стили для изображения в первой секции */
+  max-width: 715px;
 }
-
-
 .about-section {
-    /* Стили для второй секции */
+  /* Стили для второй секции */
+  background-color: #fff;
+  padding: 100px 0;
 }
 
 select {
-    /* Стили для выпадающего списка */
+  /* Стили для выпадающего списка */
+  border: 1px solid rgba(48, 48, 48, 0.3);
+  border-radius: 5px;
+  width: 150px;
+  height: 36px;
+  appearance: none;
+  background-image: url(ep_arrow-down.svg);
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  font-weight: 400;
+  font-size: 16px;
+  padding: 9px 10px 8px 12px;
 }
 
 .section-title {
-    /* Стили для заголовков во второй секции */
+  /* Стили для заголовков во второй секции */
+  font-weight: 700;
+  font-size: 24px;
+  margin-bottom: 25px;
 }
 
 .frameworks-list {
-    /* Стили для маркированного списка во второй секции */
+  /* Стили для маркированного списка во второй секции */
+  list-style-image: url(./solar_map-arrow-up-bold.svg);
+  padding-left: 20px;
+  font-weight: 400;
+  font-size: 16px;
 }
 
 .books-list {
-    /* Стили для нумерованного списка во второй секции */
+  /* Стили для нумерованного списка во второй секции */
+  font-weight: 400;
+  font-size: 16px;
+  padding-left: 20px;
 }
 
 .label {
-    /* Стили для подписей чекбоксов */
+  /* Стили для подписей чекбоксов */
+  font-weight: 400;
+  font-size: 16px;
 }
 
 .text-field {
-    /* Стили для односточного поля ввода текста */
+  /* Стили для односточного поля ввода текста */
+  border: 1px solid rgba(48, 48, 48, 0.3);
+  border-radius: 5px;
+  width: 330px;
+  height: 36px;
+  padding: 8px;
+  font-weight: 400;
+  font-size: 16px;
 }
 
 .btn {
-    /* Стили для кнопки */
+  /* Стили для кнопки */
+  font-weight: 700;
+  font-size: 14px;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  width: 125px;
+  height: 36px;
+  background-color: #2965f1;
 }
 
 .line {
-    /* Стили для линии */
+  /* Стили для линии */
+  margin: 60px 0px;
+  border: 1px solid rgba(48, 48, 48, 0.3);
 }
 
 table {
-    /* Стили для таблицы */
+  /* Стили для таблицы */
+  border-collapse: collapse;
+  font-size: 14px;
 }
 
-th, td {
-    /* Стили для ячеек таблицы */
+th,
+td {
+  /* Стили для ячеек таблицы */
+  border: 1px solid #95a1bb;
+  padding: 12px;
+  text-align: left;
 }
 
 footer {
-    /* Стили для футера */
+  /* Стили для футера */
+  background-color: rgba(163, 167, 255, 0.3);
+  padding: 26px 0;
 }
 
 .footer-link {
-    /* Стили для футера */
+  /* Стили для футера */
+  text-decoration: none;
+  font-weight: 400;
+  font-size: 14px;
+  color: #2965f1;
 }
